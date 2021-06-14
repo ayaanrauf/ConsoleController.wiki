@@ -1,1 +1,1 @@
-Wiki, Readme, program, and Projects are all WIP
+Welcome to the ConsoleController wiki! Here you will find (mostly) updated information regarding ConsoleController. Hope you like it! It is still a WIP.
