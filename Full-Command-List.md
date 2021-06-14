@@ -7,6 +7,10 @@
 2. sys.shutdown.30s - Will shut down your computer using the default timing (30s)
 3. sys.shutdown.quick - Immediate shutdown
 4. sys.shutdown.custom-seconds-amount - Will shut down your computer after the amount of time that you entered.
-5. sys-clock-date-time.show - shows the local date and time
+5. clock-date-time.show - shows the local date and time
 6. console.close - ends the process
-7. console.github-repo.open - opens this Github repository
+7. github-repo.open - opens this Github repository
+8. github-repo.wiki.open - opens this Github repository's wiki
+9. console.help - opens this Github repository's wiki
+10. github-repo.projects.open - opens this Github repository's project board list
+11. github-repo.issues.open - opens this Github repository's issue board
