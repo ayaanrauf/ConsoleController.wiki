@@ -14,3 +14,5 @@
 9. console.help - opens this Github repository's wiki
 10. github-repo.projects.open - opens this Github repository's project board list
 11. github-repo.issues.open - opens this Github repository's issue board
+12. suicidal.help - Brings the user to the Samaritans Hope page so they can receive help if needed (variants: suicide-help, suicidal-thoughts.help)
+13. commands.list - Opens up the wiki page of "Full Command List" (the one you're on right now) so they can see all the commands
