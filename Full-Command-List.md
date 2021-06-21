@@ -4,6 +4,10 @@
     b. sys-pre-ins-exe >> ms-edge - opens Microsoft Edge
     c. sys-pre-ins-exe >> taskmgr - opens Task Manager
     d. sys-pre-ins-exe >> ctrl-panel - opens Control Panel
+    e. sys-pre-ins-exe >> msconfig - opens System Configuration
+    f. sys-pre-ins-exe >> resmon - opens Resource Monitor
+    g. sys-pre-ins-exe >> msinfo32 - opens System Information
+    h. sys-pre-ins-exe >> run-exe - opens Run
 2. sys.shutdown.30s - Will shut down your computer using the default timing (30s)
 3. sys.shutdown.quick - Immediate shutdown
 4. sys.shutdown.custom-seconds-amount - Will shut down your computer after the amount of time that you entered.
