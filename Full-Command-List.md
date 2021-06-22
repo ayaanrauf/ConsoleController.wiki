@@ -1,4 +1,4 @@
-# Full Command List with a Brief Description for Each Command
+# Full Command List with a Brief Description for Each Command. DOES NOT LIST EASTER EGGS
 1. sys-pre-ins-exe - A command that allows you to open some preinstalled applications on your PC.
     **a.** sys-pre-ins-exe >> notepad - opens Notepad
     **b.** sys-pre-ins-exe >> ms-edge - opens Microsoft Edge
@@ -20,3 +20,9 @@
 11. github-repo.issues.open - opens this Github repository's issue board
 12. suicidal.help - Brings the user to the Samaritans Hope page so they can receive help if needed (variants: suicide-help, suicidal-thoughts.help)
 13. commands.list - Opens up the wiki page of "Full Command List" (the one you're on right now) so they can see all the commands
+14. search-engine.open - Opens the search engine listed in the sub-command.
+    **a.** search-engine.open >> google.open - opens Google 
+    **b.** search-engine.open >> bing.open - opens Bing. Honestly Bing isn't that bad, but they both have their good and bad features. 
+    **a.** search-engine.open >> yahoo.open - opens Yahoo 
+    **a.** search-engine.open >> baidu.open - opens Baidu
+    **a.** search-engine.open >> yandex.open - opens Yandex
