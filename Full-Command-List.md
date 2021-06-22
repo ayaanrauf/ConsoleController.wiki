@@ -26,3 +26,4 @@
     **a.** search-engine.open >> yahoo.open - opens Yahoo 
     **a.** search-engine.open >> baidu.open - opens Baidu
     **a.** search-engine.open >> yandex.open - opens Yandex
+15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
