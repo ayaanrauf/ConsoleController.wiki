@@ -23,7 +23,12 @@
 14. search-engine.open - Opens the search engine listed in the sub-command.
     **a.** search-engine.open >> google.open - opens Google 
     **b.** search-engine.open >> bing.open - opens Bing. Honestly Bing isn't that bad, but they both have their good and bad features. 
-    **a.** search-engine.open >> yahoo.open - opens Yahoo 
-    **a.** search-engine.open >> baidu.open - opens Baidu
-    **a.** search-engine.open >> yandex.open - opens Yandex
+    **c.** search-engine.open >> yahoo.open - opens Yahoo 
+    **d.** search-engine.open >> baidu.open - opens Baidu
+    **e.** search-engine.open >> yandex.open - opens Yandex
+    **f.** search-engine.open >> duckduckgo.open - opens DuckDuckGo
+    **g.** search-engine.open >> askjeeves.open - opens Ask (variant: ask.open)
+    **h.** search-engine.open >> ecosia.open - opens Ecosia
+    **i.** search-engine.open >> aol.open - opens Aol
+    **j.** search-engine.open >> archiveorg.open - opens Internet Archive. I think it does count as a search engine.
 15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
