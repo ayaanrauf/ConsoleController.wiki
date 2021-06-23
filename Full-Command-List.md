@@ -33,3 +33,5 @@
     **j.** search-engine.open >> archiveorg.open - opens Internet Archive. I think it does count as a search engine.
 15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
 16. copyright - shows the basic info and copyright info of the program.
+17. sys.restart.30s - restarts your system in the default time, 30 seconds
+18. sys.restart.quick - restarts your system immediately
