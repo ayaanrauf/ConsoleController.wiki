@@ -35,3 +35,8 @@
 16. copyright - shows the basic info and copyright info of the program.
 17. sys.restart.30s - restarts your system in the default time, 30 seconds
 18. sys.restart.quick - restarts your system immediately
+19. (in development for Usefulness Update) socialmedia.open - opens a specific social media
+    **a.** socialmedia.open >> twtr - opens Twitter
+    **b.** socialmedia.open >> reddit - opens Reddit
+    **c.** socialmedia.open >> insta - opens Instagram
+    **d.** socialmedia.open >> fb - opens Facebook
