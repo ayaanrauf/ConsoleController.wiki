@@ -40,3 +40,18 @@
     **b.** socialmedia.open >> reddit - opens Reddit
     **c.** socialmedia.open >> insta - opens Instagram
     **d.** socialmedia.open >> fb - opens Facebook
+20. (indev for Usefulness Update) formal.socialmedia.open - opens a more "formal" social media
+    **a.** formal.socialmedia.open >> slack - opens Slack
+    **b.** formal.socialmedia.open >> gclass - opens Google Classroom
+    **c.** formal.socialmedia.open >> mteams - opens Microsoft Teams
+21. (indev for Usefulness Update) chat.socialmedia.open - opens a chat app
+    **a.** chat.socialmedia.open >> disc - opens Discord
+    **b.** chat.socialmedia.open >> gch - opens Google Chat (formerly Hangouts)
+    **c.** chat.socialmedia.open >> fbmsgr - opens Facebook Messenger
+    **d.** chat.socialmedia.open >> whapp - opens Whatsapp
+    **e.** chat.socialmedia.open >> line - opens Line
+    **f.** chat.socialmedia.open >> snapch - opens Snapchat
+    **g.** chat.socialmedia.open >> wch - opens WeChat
+    **h.** chat.socialmedia.open >> msk - opens Skype
+    **i.** chat.socialmedia.open >> vb - opens Viber (less popular in the West but popular in the East)
+    **j.** chat.socialmedia.open >> tlg - opens Telegram
