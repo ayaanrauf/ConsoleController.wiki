@@ -15,6 +15,7 @@
 6. console.close - ends the process
 7. github-repo.open - opens this Github repository
 8. github-repo.wiki.open - opens this Github repository's wiki
+9. github-repo.issues.open - opens this Github repository's issues page
 9. console.help - opens this Github repository's wiki
 10. github-repo.projects.open - opens this Github repository's project board list
 11. github-repo.issues.open - opens this Github repository's issue board
