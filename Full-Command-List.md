@@ -57,5 +57,7 @@
     **h.** chat.socialmedia.open >> msk - opens Skype
     **i.** chat.socialmedia.open >> vb - opens Viber (less popular in the West but popular in the East)
     **j.** chat.socialmedia.open >> tlg - opens Telegram
-23. (indev for Usefulness Update) email.open - opens mail.google.com (Google Gmail) - Variant: gmail.open
-**THIS WILL BE CHANGED TO SUPPORT MOST MAILING PROVIDERS IN THE NEXT SNAPSHOT/PATCH**
+23. (indev for Usefulness Update) email.open 
+    **a.** email.open >> proton - opens ProtonMail (alternative: "protonmail")
+    **b.** email.open >> gmail - opens Gmail
+Need to add the rest
