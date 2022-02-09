@@ -60,4 +60,6 @@
 23. (indev for Usefulness Update) email.open 
     **a.** email.open >> proton - opens ProtonMail (alternative: "protonmail")
     **b.** email.open >> gmail - opens Gmail
-Need to add the rest
+    **b.** email.open >> outlook - opens Microsoft Outlook
+    **b.** email.open >> yahoo - opens Yahoo Mail (alternative: "yahoomail")
+    **b.** email.open >> zoho - opens Zoho Mail
