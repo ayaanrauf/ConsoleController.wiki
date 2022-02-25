@@ -14,7 +14,7 @@ Yes, development will continue after the first full release.
 ## Where can we see a list of commands?
 You can see it in the wiki, but it may be out of date and/or some may be missing.
 ## Who works on this?
-I (astronomerayaan) and the current and only contributor to this project.
+I (astronomerayaan) am the current and only contributor to this project.
 ## Where can I find more info?
 You can find it here, the wiki.
 ## What is the license for this?
