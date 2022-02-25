@@ -1,4 +1,4 @@
-# Full Command List with a Brief Description for Each Command. DOES NOT LIST EASTER EGGS
+# Full Command List
 1. sys-pre-ins-exe - A command that allows you to open some preinstalled applications on your PC.
     **a.** sys-pre-ins-exe >> notepad - opens Notepad
     **b.** sys-pre-ins-exe >> ms-edge - opens Microsoft Edge
@@ -33,7 +33,7 @@
     **i.** search-engine.open >> aol.open - opens Aol
     **j.** search-engine.open >> archiveorg.open - opens Internet Archive. I think it does count as a search engine.
 15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
-16. copyright - shows the basic info and copyright info of the program.
+16. copyright - shows the basic info and copyright info of the program. (variants: "copyright-info", "c"
 17. sys.restart.30s - restarts your system in the default time, 30 seconds
 18. sys.restart.quick - restarts your system immediately
 19. sys.restart.custom-seconds-amount (indev for Usefulness Update) - restarts your system after the amount of time that you entered
@@ -41,7 +41,7 @@
     **a.** socialmedia.open >> twtr - opens Twitter
     **b.** socialmedia.open >> reddit - opens Reddit
     **c.** socialmedia.open >> insta - opens Instagram
-    **d.** socialmedia.open >> fb - opens Facebook
+    **d.** socialmedia.open >> fb - opens Facebook (variants: "meta", "metafb"
 21. (indev for Usefulness Update) formal.socialmedia.open - opens a more "formal" social media
     **a.** formal.socialmedia.open >> slack - opens Slack
     **b.** formal.socialmedia.open >> gclass - opens Google Classroom
