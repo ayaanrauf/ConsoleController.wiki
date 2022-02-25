@@ -22,16 +22,16 @@
 12. suicidal.help - Brings the user to the Samaritans Hope page so they can receive help if needed (variants: suicide-help, suicidal-thoughts.help)
 13. commands.list - Opens up the wiki page of "Full Command List" (the one you're on right now) so they can see all the commands
 14. search-engine.open - Opens the search engine listed in the sub-command.
-    **a.** search-engine.open >> google.open - opens Google 
-    **b.** search-engine.open >> bing.open - opens Bing. Honestly Bing isn't that bad, but they both have their good and bad features. 
-    **c.** search-engine.open >> yahoo.open - opens Yahoo 
-    **d.** search-engine.open >> baidu.open - opens Baidu
-    **e.** search-engine.open >> yandex.open - opens Yandex
-    **f.** search-engine.open >> duckduckgo.open - opens DuckDuckGo
-    **g.** search-engine.open >> askjeeves.open - opens Ask (variant: ask.open)
-    **h.** search-engine.open >> ecosia.open - opens Ecosia
-    **i.** search-engine.open >> aol.open - opens Aol
-    **j.** search-engine.open >> archiveorg.open - opens Internet Archive. I think it does count as a search engine.
+    **a.** search-engine.open >> google - opens Google 
+    **b.** search-engine.open >> bing - opens Bing. Honestly Bing isn't that bad, but they both have their good and bad features. 
+    **c.** search-engine.open >> yahoo - opens Yahoo 
+    **d.** search-engine.open >> baidu - opens Baidu
+    **e.** search-engine.open >> yandex - opens Yandex
+    **f.** search-engine.open >> duckduckgo - opens DuckDuckGo
+    **g.** search-engine.open >> askjeeves - opens Ask (variants: ask, askcom)
+    **h.** search-engine.open >> ecosia - opens Ecosia
+    **i.** search-engine.open >> aol - opens Aol
+    **j.** search-engine.open >> archiveorg - opens Internet Archive. I think it does count as a search engine. (variants: archive)
 15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
 16. copyright - shows the basic info and copyright info of the program. (variants: "copyright-info", "c"
 17. sys.restart.30s - restarts your system in the default time, 30 seconds
