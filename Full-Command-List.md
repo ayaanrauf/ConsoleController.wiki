@@ -122,8 +122,8 @@
 
     **b.** email.open >> gmail - opens Gmail
 
-    **b.** email.open >> outlook - opens Microsoft Outlook
+    **c.** email.open >> outlook - opens Microsoft Outlook
 
-    **b.** email.open >> yahoo - opens Yahoo Mail (alternative: "yahoomail")
+    **d.** email.open >> yahoo - opens Yahoo Mail (alternative: "yahoomail")
 
-    **b.** email.open >> zoho - opens Zoho Mail
+    **e.** email.open >> zoho - opens Zoho Mail
