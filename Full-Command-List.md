@@ -57,7 +57,7 @@
 
     **f.** search-engine.open >> duckduckgo - opens DuckDuckGo
 
-    **g.** search-engine.open >> askjeeves - opens Ask (variants: ask, askcom)
+    **g.** search-engine.open >> askjeeves - opens Ask (variants: *ask*, *askcom*)
 
     **h.** search-engine.open >> ecosia - opens Ecosia
 
@@ -65,10 +65,10 @@
 
     **j.** search-engine.open >> archiveorg - opens Internet Archive. I think it does count as a search engine. (variants: archive)
 
-15. console.crash - crashes the console application. (Variants: console.abort, crash, abort)
+15. console.crash - crashes the console application. (Variants: *console.abort*, *crash*, *abort*)
 
-16. copyright - shows the basic info and copyright info of the program. (variants: "copyright-info", "c", "license", "license-info", "licensing", 
-"licensing-info")
+16. copyright - shows the basic info and copyright info of the program. (variants: *copyright-info*, *c*, *license*, *license-info*, *licensing*, 
+*licensing-info*)
 
 17. sys.restart.30s - restarts your system in the default time, 30 seconds
 
@@ -84,7 +84,7 @@
 
     **c.** socialmedia.open >> insta - opens Instagram
 
-    **d.** socialmedia.open >> fb - opens Facebook (variants: "meta", "metafb"
+    **d.** socialmedia.open >> fb - opens Facebook (variants: *meta*, *metafb*)
 
 21. (indev for Usefulness Update) formal.socialmedia.open - opens a more "formal" social media
 
@@ -98,7 +98,7 @@
 
     **a.** chat.socialmedia.open >> disc - opens Discord
 
-    **b.** chat.socialmedia.open >> gch - opens Google Chat (formerly Hangouts)
+    **b.** chat.socialmedia.open >> gch - opens Google Chat (formerly Hangouts) [variant - *hangouts*]
 
     **c.** chat.socialmedia.open >> fbmsgr - opens Facebook Messenger
 
@@ -118,12 +118,22 @@
 
 23. (indev for Usefulness Update) email.open 
 
-    **a.** email.open >> proton - opens ProtonMail (alternative: "protonmail")
+    **a.** email.open >> proton - opens ProtonMail (alternative: *protonmail*)
 
     **b.** email.open >> gmail - opens Gmail
 
     **c.** email.open >> outlook - opens Microsoft Outlook
 
-    **d.** email.open >> yahoo - opens Yahoo Mail (alternative: "yahoomail")
+    **d.** email.open >> yahoo - opens Yahoo Mail (alternative: *yahoomail*)
 
     **e.** email.open >> zoho - opens Zoho Mail
+
+24. (indev for Usefulness Update) roadmap - shows all roadmaps
+
+25. (indev for Usefulness Update) roadmap.sub - select the roadmap that you want to go to
+
+    **a.** roadmap.sub >> 1.1 - opens Usefulness Update (update 1.1) roadmap/dev progress (variant - *usefulnessupdate*)
+
+    **b.** roadmap.sub >> 1.2 - opens Technically Updated (update 1.2) roadmap/dev progress (variant - *technicallyupdated*)
+
+    **b.** roadmap.sub >> 1.3 - opens Bugs 'n' Jabber (update 1.3) roadmap/dev progress (variant - *bugsnjabber*)
