@@ -94,7 +94,7 @@
 
     **c.** formal.socialmedia.open >> mteams - opens Microsoft Teams
 
-22. (indev for Usefulness Update) chat.socialmedia.open - opens a chat app
+22. (indev for Usefulness Update) chat.socialmedia.open ***NOT ADDED YET*** - opens a chat app
 
     **a.** chat.socialmedia.open >> disc - opens Discord
 
